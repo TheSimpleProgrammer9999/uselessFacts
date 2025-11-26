@@ -1,0 +1,66 @@
+h1 {
+    font-family: sans-serif;
+    font-size: 40px;
+}
+
+p {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: gray;
+}
+
+#button1 {
+    border-radius: 10px;
+    width: 180px;
+    height: 90px;
+    font-size: 30px;
+    margin-left: 350px;
+    background-color: red;
+}
+#button2 {
+    border-radius: 10px;
+    width: 180px;
+    height: 90px;
+    font-size: 30px;
+    margin-left: 500px;
+    background-color: blue;
+}
+#buttonSubmit1 {
+    border-radius: 10px;
+    width: 190px;
+    height: 90px;
+    font-size: 30px;
+}
+#buttonSubmit2 {
+    border-radius: 10px;
+    width: 190px;
+    height: 90px;
+    font-size: 30px;
+}
+
+#button1:hover {
+    background-color: darkred;
+}
+#button2:hover {
+    background-color: darkblue;
+}
+#buttonSubmit1:hover {
+    background-color: darkgray;
+}
+#buttonSubmit2:hover {
+    background-color: darkgray;
+}
+
+#fact {
+    font-size: 30px;
+}
+#fact2 {
+    font-size: 30px;
+}
+
+select {
+    font-size: 25px;
+    border-radius: 10px;
+}
